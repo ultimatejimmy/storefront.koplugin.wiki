@@ -11,3 +11,4 @@ Welcome to the Storefront wiki. Storefront is a plugin for KOReader that allows 
 - [[3.-Usage|3. Usage]] — Navigating the four main sections of the interface, understanding offline caching, and non-touch device conventions.
 - [[4.-Management|4. Management]] — Disabling, deleting, matching repositories, and ignoring updates.
 - [[5.-Troubleshooting|5. Troubleshooting]] — Common issues and how to fix them.
+- [[6.-Settings|6. Settings]] — Configuring catalog source, cache, 0-star forks, GitHub token, and update channel.
