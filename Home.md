@@ -6,9 +6,10 @@ Welcome to the Storefront wiki. Storefront is a plugin for KOReader that allows 
 
 ## Documentation Index
 
-- [[1.-Installation|1. Installation]] — How to install Storefront and configure custom plugin directories.
-- [[2.-Configuration|2. Configuration]] — Setting up a GitHub Personal Access Token (PAT) for higher rate limits.
-- [[3.-Usage|3. Usage]] — Navigating the five main tabs of the interface, understanding offline caching, and non-touch device conventions.
-- [[4.-Management|4. Management]] — Managing plugins, patches, and fonts (disabling, deleting, and updating).
+- [[1.-Installation|1. Installation]] — How to install Storefront and requirements.
+- [[2.-Usage|2. Usage]] — Navigating the five main tabs (Plugins, Patches, Fonts, Installed, Updates), workflow, and release version management.
+- [[3.-Management|3. Management]] — Managing installed plugins, patches, and fonts (enabling, disabling, deleting, and settings).
+- [[4.-Language-Support|4. Language Support]] — Automatic language detection across 17 supported languages and native font specimens.
 - [[5.-Troubleshooting|5. Troubleshooting]] — Common issues and how to fix them.
-- [[6.-Settings|6. Settings]] — Configuring catalog source, cache, 0-star forks, GitHub token, and update channel.
+- [[6.-Settings|6. Settings]] — Detailed settings card guide: catalog sources, caching, 0-star forks, GitHub token, and updates.
+- [[7.-Advanced-Configuration|7. Advanced Configuration]] — Setting up a GitHub Personal Access Token (PAT) via configuration file.
