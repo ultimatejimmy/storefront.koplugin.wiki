@@ -14,5 +14,7 @@ Welcome to the Storefront wiki. Storefront is a plugin for KOReader that allows 
 - [[6.-Settings|6. Settings]] — Detailed settings card guide: catalog sources, caching, 0-star forks, GitHub token, screensaver modes & display options, and updates.
 
 - [[7.-Advanced-Configuration|7. Advanced Configuration]] — Setting up a GitHub Personal Access Token (PAT) via configuration file.
+- [[8.-Blueprints|8. Blueprints]] — Export, import, and share complete setups (plugins, patches, fonts, screensavers, and settings) via files or 6-character cloud codes.
+
 
 
