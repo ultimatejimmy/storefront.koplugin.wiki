@@ -13,7 +13,8 @@ Welcome to the Storefront wiki. Storefront is a plugin for KOReader that allows 
 - [[5.-Troubleshooting|5. Troubleshooting]] — Common issues, error messages, and solutions.
 - [[6.-Settings|6. Settings]] — Detailed settings card guide: top-level catalog refresh, catalog sources, cache limit & storage eviction, notifications, 0-star forks, GitHub token, screensaver modes & display options, and self-updates.
 - [[7.-Advanced-Configuration|7. Advanced Configuration]] — Setting up a GitHub Personal Access Token (PAT) via in-app settings or configuration file.
-- [[8.-Blueprints|8. Blueprints]] — Export, import, and share complete setups (plugins, patches, fonts, screensavers, and settings) via files or 6-character cloud codes.
+- [[8.-Blueprints|8. Blueprints]] — Export, import, and share complete setups (plugins, patches, fonts, screensavers, and settings) via files or 6-character cloud codes with zero personal data collection.
+- [[9.-Memory-Conductor|9. Memory Conductor & Developer API]] — Automatic cross-plugin memory protection, background task serialization, and the developer API (`onMemoryReclaim` & `storefront_conductor`).
 
 
 
